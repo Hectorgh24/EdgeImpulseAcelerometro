@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#F2F2F7"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/status_jni"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Estado: Iniciando..."
+        android:textSize="12sp"
+        android:textColor="#8E8E93" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="IA Motion Tracker"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginTop="10dp"
+        android:textColor="#1C1C1E"/>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        app:cardCornerRadius="15dp"
+        app:cardElevation="4dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="30dp"
+            android:gravity="center"
+            android:background="#FFFFFF">
+
+            <TextView
+                android:id="@+id/prediction_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Esperando..."
+                android:textSize="32sp"
+                android:textStyle="bold"
+                android:textColor="#007AFF" />
+
+            <TextView
+                android:id="@+id/confidence_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Confianza: 0%"
+                android:textSize="16sp"
+                android:layout_marginTop="8dp"
+                android:textColor="#8E8E93"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Lectura de Acelerómetro"
+        android:layout_marginTop="30dp"
+        android:textStyle="bold"
+        android:textColor="#1C1C1E"/>
+
+    <TextView
+        android:id="@+id/sensor_data_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="X: 0.0 | Y: 0.0 | Z: 0.0"
+        android:fontFamily="monospace"
+        android:layout_marginTop="10dp"
+        android:background="#E5E5EA"
+        android:padding="12dp"
+        android:textColor="#1C1C1E"/>
+
+</LinearLayout>
